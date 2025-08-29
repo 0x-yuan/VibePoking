@@ -13,8 +13,8 @@ class Settings(BaseSettings):
     openai_api_key: str = Field(..., description="OpenAI API key")
     
     # PokeAgent Configuration  
-    pokeagent_name: str = Field(..., description="PokeAgent username")
-    pokeagent_password: str = Field(..., description="PokeAgent password")
+    showdown_username: str = Field(..., description="PokeAgent username")
+    showdown_password: str = Field(..., description="PokeAgent password")
     
     # Server Configuration
     default_server: Literal["PokeAgent", "Localhost"] = Field(

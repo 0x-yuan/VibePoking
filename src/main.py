@@ -81,7 +81,7 @@ async def run_battle(n_battles: int = None, server_config: str = None):
         teambuilder = CustomTeamBuilder(TEAM_1)
         
         player = PokeChampLLMMinimaxPlayer(
-            account_configuration=AccountConfiguration(settings.pokeagent_name, settings.pokeagent_password),
+            account_configuration=AccountConfiguration(settings.showdown_username, settings.showdown_password),
             server_configuration=server_configuration,
             battle_format=settings.battle_format,
             max_concurrent_battles=settings.max_concurrent_battles,
