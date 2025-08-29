@@ -69,13 +69,12 @@ class MoveAnalyzer:
                 bias_tera = self._calculate_tera_bias(mv_id, llm_preferences, bias)
                 scored_actions.append((tera_score * bias_tera, mv, {"terastallize": True, "is_switch": False}))
         
-        # 分析切換（特別是當沒有招式可用時）
-        if not available_moves or len(scored_actions) == 0:
-            for pokemon in available_switches:
-                pokemon_species = getattr(pokemon, "species", "").lower()
-                base_switch_score = self._calculate_switch_score(pokemon, our, opp)
-                switch_bias = self._calculate_switch_bias(pokemon_species, llm_switch_preferences)
-                scored_actions.append((base_switch_score * switch_bias, pokemon, {"terastallize": False, "is_switch": True}))
+        # 分析切換：無論是否有招式，都將切換納入候選，讓引擎在同一個候選集中權衡
+        for pokemon in available_switches:
+            pokemon_species = getattr(pokemon, "species", "").lower()
+            base_switch_score = self._calculate_switch_score(pokemon, our, opp)
+            switch_bias = self._calculate_switch_bias(pokemon_species, llm_switch_preferences)
+            scored_actions.append((base_switch_score * switch_bias, pokemon, {"terastallize": False, "is_switch": True}))
 
         scored_actions.sort(key=lambda x: -x[0])
         return scored_actions[:self._max_action_candidates]
