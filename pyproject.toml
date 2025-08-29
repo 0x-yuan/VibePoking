@@ -1,0 +1,18 @@
+[project]
+name = "poke-env-mycode"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "poke-env>=0.10.0",
+    "ray[rllib]==2.48.0",
+    "torch>=2.8.0",
+    "openai>=1.40.0",
+    "dotenv>=0.9.9",
+    "pydantic",
+    "langchain",
+    "langchain-openai",
+    "rich>=13.0.0",
+    "inquirer>=3.0.0",
+]
