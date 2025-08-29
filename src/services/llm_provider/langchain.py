@@ -12,6 +12,7 @@ import time
 from langchain_openai import ChatOpenAI  # type: ignore
 from langchain_core.prompts import ChatPromptTemplate  # type: ignore
 from langchain_core.output_parsers import StrOutputParser  # type: ignore
+from src.config.settings import settings
 
 from .base import LLMProvider, LLMRequest
 
@@ -24,12 +25,8 @@ class LangChainLLMProvider(LLMProvider):
 
     def __init__(self, model: Optional[str] = None, api_key: Optional[str] = None):
         self.model = model or os.getenv("OPENAI_MODEL", "gpt-4o-mini")
-        key = api_key or os.getenv("OPENAI_API_KEY")
-        if not key:
-            raise ValueError("OPENAI_API_KEY is required")
+        key = api_key or settings.openai_api_key
         self.api_key: SecretStr = SecretStr(key)
-
-        assert self.api_key is not None, "OPENAI_API_KEY is required"
 
         self._prompt = ChatPromptTemplate.from_messages(
             [("system", "{system}"), ("user", "{user}")]

@@ -3,7 +3,7 @@ VibePokingAgent - Simple Main
 """
 
 import asyncio
-from dotenv import load_dotenv
+from src.config.settings import settings
 from src.components.pokechamp_player_component import PokeChampLLMMinimaxPlayer
 from src.services.llm_provider.langchain import LangChainLLMProvider
 from src.utils.console_manager import console_manager
@@ -11,8 +11,6 @@ from src.utils.interactive_menu import interactive_menu
 from src.components.teambuilder_component import CustomTeamBuilder
 from poke_env import AccountConfiguration
 from poke_env.ps_client.server_configuration import ServerConfiguration
-
-load_dotenv()
 
 PokeAgentServerConfiguration = ServerConfiguration(
     "wss://pokeagentshowdown.com/showdown/websocket",
@@ -66,9 +64,13 @@ Ability: Intimidate
 - Blizzard  
 - Earthquake"""
 
-async def run_battle(n_battles: int = 1, server_config: str = "PokeAgent"):
+async def run_battle(n_battles: int = None, server_config: str = None):
     """Run battle"""
     try:
+        # Use default values from settings if not provided
+        n_battles = n_battles or settings.default_battles
+        server_config = server_config or settings.default_server
+        
         console_manager.print_info("Creating players...")
         
         # 選擇服務器配置
@@ -79,10 +81,10 @@ async def run_battle(n_battles: int = 1, server_config: str = "PokeAgent"):
         teambuilder = CustomTeamBuilder(TEAM_1)
         
         player = PokeChampLLMMinimaxPlayer(
-            account_configuration=AccountConfiguration("", ""),
+            account_configuration=AccountConfiguration(settings.pokeagent_name, settings.pokeagent_password),
             server_configuration=server_configuration,
-            battle_format="gen1ou",
-            max_concurrent_battles=0,
+            battle_format=settings.battle_format,
+            max_concurrent_battles=settings.max_concurrent_battles,
             llm_provider=LangChainLLMProvider(),
             team=teambuilder
         )
