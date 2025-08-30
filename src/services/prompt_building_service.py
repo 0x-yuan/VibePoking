@@ -8,6 +8,8 @@ import json
 import re
 from typing import Set
 from .llm_provider.base import LLMRequest
+from ..utils.type_effectiveness_utils import TypeEffectivenessHelper
+from .one_step_lookahead_service import build_one_step_lookahead_summary
 
 
 class LLMPromptBuilder:
@@ -57,6 +59,8 @@ class LLMPromptBuilder:
             f"Can Terastallize: {bool(getattr(battle, 'can_tera', False))}\n"
             f"Available Moves: {available_moves}\n"
             f"Available Switches: {available_switches}\n"
+            f"One-step Lookahead (our action -> approx HPs):\n"
+            f"{build_one_step_lookahead_summary(battle, TypeEffectivenessHelper(gen=9))}\n"
             f"Recent History (last {history_tokens} turns):\n{recent_history}\n\n"
             f"Consider type matchups carefully:\n"
             f"- What types is our current Pokémon weak/resistant to?\n"
