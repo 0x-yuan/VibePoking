@@ -12,6 +12,7 @@ from ..services.move_analysis_service import MoveAnalyzer
 from ..services.prompt_building_service import LLMPromptBuilder
 from ..services.minimax_engine_service import MinimaxEngine
 from ..utils.console_manager import console_manager
+from ..utils.battle_logger import battle_logger
 from poke_env.battle import Battle
 
 
@@ -210,3 +211,40 @@ class PokeChampLLMMinimaxPlayer(Player):
         except Exception:
             # 忽略記錄錯誤以避免干擾對戰流程
             pass
+
+    def _battle_finished_callback(self, battle: Battle) -> None:
+        """戰鬥結束時的回調函數"""
+        try:
+            # 確定戰鬥結果
+            result = "win" if battle.won else "loss"
+            
+            # 收集戰鬥資訊
+            battle_tag = getattr(battle, 'battle_tag', f"battle_{battle.turn}")
+            opponent = getattr(battle, 'opponent_username', 'unknown')
+            duration_turns = getattr(battle, 'turn', 0)
+            battle_format = getattr(battle, 'format', 'unknown')
+            
+            # 計算最終比分 (存活的寶可夢數量)
+            our_alive = len([p for p in battle.team.values() if not p.fainted])
+            opp_alive = len([p for p in battle.opponent_team.values() if not p.fainted])
+            final_score = f"{our_alive}-{opp_alive}"
+            
+            # 收集隊伍資訊
+            our_team = ", ".join([p.species for p in battle.team.values()])
+            
+            # 記錄戰鬥結果
+            battle_logger.log_battle_result(
+                battle_tag=battle_tag,
+                result=result,
+                opponent=opponent,
+                our_team=our_team,
+                duration_turns=duration_turns,
+                final_score=final_score,
+                battle_format=battle_format
+            )
+            
+            # 在控制台顯示簡潔的戰鬥結果
+            console_manager.print_success(f"戰鬥結束: {result.upper()} vs {opponent} ({final_score})")
+            
+        except Exception as e:
+            console_manager.print_error(f"記錄戰鬥結果時發生錯誤: {e}")
