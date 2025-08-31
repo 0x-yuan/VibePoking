@@ -92,8 +92,7 @@ async def run_battle(n_battles: int = None, server_config: str = None):
         console_manager.print_success("Players created!")
         console_manager.print_info(f"Starting {n_battles} battles...")
 
-        for _ in range(n_battles):
-            await player.ladder(1)
+        await player.ladder(n_battles)
 
         console_manager.print_success(f"Battle complete! Wins: {player.n_won_battles}/{player.n_finished_battles}")
 
