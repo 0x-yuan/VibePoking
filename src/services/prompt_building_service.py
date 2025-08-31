@@ -28,6 +28,7 @@ class LLMPromptBuilder:
         """
         try:
             url = f"https://vibepoking-state-server.zeabur.app/move/{move_id}"
+
             response = requests.get(url, timeout=3)
             if response.status_code == 200:
                 return response.json()
@@ -69,11 +70,12 @@ class LLMPromptBuilder:
             move_id = getattr(move, 'id', 'move')
             available_moves.append(move_id)
             
-            # 從API獲取技能詳細資料
-            move_detail = LLMPromptBuilder.fetch_move_details(move_id)
+            # 從move對象獲取顯示名稱，然後調用API獲取技能詳細資料
+            move_name = getattr(move, 'entry', {}).get('name', move_id)
+            move_detail = LLMPromptBuilder.fetch_move_details(move_name)
             if move_detail:
                 moves_details.append(
-                    f"- {move_detail.get('name', move_id)}: "
+                    f"- {move_detail.get('name', move_name)}: "
                     f"Type: {move_detail.get('type', 'Unknown')}, "
                     f"Power: {move_detail.get('power', 'N/A')}, "
                     f"Accuracy: {move_detail.get('accuracy', 'N/A')}%, "
@@ -81,7 +83,7 @@ class LLMPromptBuilder:
                     f"Effect: {move_detail.get('effect_short', move_detail.get('effect', 'No description'))}"
                 )
             else:
-                moves_details.append(f"- {move_id}: Details not available")
+                moves_details.append(f"- {move_name}: Details not available")
         available_switches = []
         for p in (battle.available_switches or []):
             species = getattr(p, 'species', 'unknown')
