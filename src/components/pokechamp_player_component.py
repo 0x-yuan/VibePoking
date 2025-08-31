@@ -12,6 +12,7 @@ from ..services.move_analysis_service import MoveAnalyzer
 from ..services.prompt_building_service import LLMPromptBuilder
 from ..services.minimax_engine_service import MinimaxEngine
 from ..utils.console_manager import console_manager
+from poke_env.battle import Battle
 
 
 class PokeChampLLMMinimaxPlayer(Player):
@@ -42,9 +43,9 @@ class PokeChampLLMMinimaxPlayer(Player):
         self._type_helper = TypeEffectivenessHelper(gen=gen)
         self._move_analyzer = MoveAnalyzer(self._type_helper, max_action_candidates)
         self._prompt_builder = LLMPromptBuilder()
-        self._minimax_engine = MinimaxEngine(self._type_helper)
+        self._minimax_engine = MinimaxEngine(self._type_helper, llm_provider=self._llm)
 
-    def choose_move(self, battle):
+    def choose_move(self, battle: Battle):
         """選擇移動的核心決策方法"""
         try:
             # 0) 邊緣情況的回退
@@ -54,9 +55,11 @@ class PokeChampLLMMinimaxPlayer(Player):
             return self._make_decision(battle)
         except Exception as e:
             console_manager.print_error(f"Critical error in choose_move: {e}")
+            import traceback
+            traceback.print_exc()
             return self._fallback_decision(battle)
 
-    def _make_decision(self, battle):
+    def _make_decision(self, battle: Battle):
         """執行主要決策邏輯"""
         # 準備回合歷史容器
         if not hasattr(battle, "_turn_logs"):
@@ -143,7 +146,7 @@ class PokeChampLLMMinimaxPlayer(Player):
         console_manager.print_info("No best action found, using fallback")
         return self._fallback_decision(battle)
 
-    def _fallback_decision(self, battle):
+    def _fallback_decision(self, battle: Battle):
         """當 LLM 失敗時的後備決策方法"""
         console_manager.print_info("Using fallback decision strategy")
         
@@ -189,7 +192,7 @@ class PokeChampLLMMinimaxPlayer(Player):
         # 最後的後備方案
         return self.choose_random_move(battle)
 
-    def _log_turn(self, battle, our_action: str, is_switch: bool, terastallize: bool) -> None:
+    def _log_turn(self, battle: Battle, our_action: str, is_switch: bool, terastallize: bool) -> None:
         """記錄簡易回合歷史到 battle._turn_logs"""
         try:
             if not hasattr(battle, "_turn_logs"):
