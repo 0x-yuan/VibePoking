@@ -25,7 +25,7 @@ class Settings(BaseSettings):
     # Battle Configuration
     default_battles: int = Field(default=1, description="Default number of battles")
     battle_format: str = Field(default="gen1ou", description="Pokemon battle format")
-    max_concurrent_battles: int = Field(default=1, description="Maximum concurrent battles")
+    max_concurrent_battles: int = Field(default=0, description="Maximum concurrent battles")
     
     class Config:
         env_file = ".env"
