@@ -81,7 +81,7 @@ async def run_battle(n_battles: int = None, server_config: str = None):
         teambuilder = CustomTeamBuilder(TEAM_1)
         
         player = PokeChampLLMMinimaxPlayer(
-            account_configuration=AccountConfiguration(settings.pokeagent_name, settings.pokeagent_password),
+            account_configuration=AccountConfiguration(settings.showdown_username, settings.showdown_password),
             server_configuration=server_configuration,
             battle_format=settings.battle_format,
             max_concurrent_battles=settings.max_concurrent_battles,
@@ -92,9 +92,8 @@ async def run_battle(n_battles: int = None, server_config: str = None):
         console_manager.print_success("Players created!")
         console_manager.print_info(f"Starting {n_battles} battles...")
 
-        for _ in range(n_battles//4):
-            await player.ladder(4)
-        await player.ladder(n_battles%4)
+        for _ in range(n_battles):
+            await player.ladder(1)
 
         console_manager.print_success(f"Battle complete! Wins: {player.n_won_battles}/{player.n_finished_battles}")
 
