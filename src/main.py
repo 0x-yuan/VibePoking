@@ -8,6 +8,7 @@ from src.components.pokechamp_player_component import PokeChampLLMMinimaxPlayer
 from src.services.llm_provider.langchain import LangChainLLMProvider
 from src.utils.console_manager import console_manager
 from src.utils.interactive_menu import interactive_menu
+from src.utils.battle_logger import battle_logger
 from src.components.teambuilder_component import CustomTeamBuilder
 from poke_env import AccountConfiguration
 from poke_env.ps_client.server_configuration import ServerConfiguration
@@ -95,7 +96,15 @@ async def run_battle(n_battles: int = None, server_config: str = None):
         for _ in range(n_battles):
             await player.ladder(1)
 
-        console_manager.print_success(f"Battle complete! Wins: {player.n_won_battles}/{player.n_finished_battles}")
+        # 顯示戰鬥統計
+        console_manager.print_success(f"戰鬥完成! 勝利: {player.n_won_battles}/{player.n_finished_battles}")
+        
+        # 顯示詳細戰鬥記錄統計
+        summary = battle_logger.get_win_rate_summary()
+        console_manager.print_info(f"總戰鬥記錄: {summary['total']} 場")
+        console_manager.print_info(f"勝負記錄: {summary['wins']}勝 {summary['losses']}敗")
+        console_manager.print_info(f"勝率: {summary['win_rate']}%")
+        console_manager.print_info("戰鬥記錄已保存至: logs/battle_results.csv")
 
     except Exception as e:
         console_manager.print_error(f"Battle failed: {e}")
