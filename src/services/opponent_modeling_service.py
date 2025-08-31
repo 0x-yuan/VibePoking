@@ -30,7 +30,13 @@ def predict_opponent_damage_candidates(
     if opp is None or us is None:
         return [("unknown", 0.0)]
 
-    observed = list(getattr(opp, "moves", {}).values() or [])
+    opp_moves = getattr(opp, "moves", {})
+    if hasattr(opp_moves, 'values'):
+        observed = list(opp_moves.values() or [])
+    elif isinstance(opp_moves, list):
+        observed = opp_moves
+    else:
+        observed = []
     if observed:
         scored = []
         for mv in observed:
