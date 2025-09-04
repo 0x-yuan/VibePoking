@@ -16,4 +16,5 @@ dependencies = [
     "rich>=13.0.0",
     "inquirer>=3.0.0",
     "pydantic-settings>=2.10.1",
+    "pandas>=2.3.1",
 ]

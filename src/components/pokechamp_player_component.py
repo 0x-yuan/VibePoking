@@ -13,7 +13,10 @@ from ..services.prompt_building_service import LLMPromptBuilder
 from ..services.minimax_engine_service import MinimaxEngine
 from ..utils.console_manager import console_manager
 from ..utils.battle_logger import battle_logger
+from ..utils.detailed_battle_recorder import detailed_recorder
 from poke_env.battle import Battle
+import time
+from datetime import datetime
 
 
 class PokeChampLLMMinimaxPlayer(Player):
@@ -61,10 +64,20 @@ class PokeChampLLMMinimaxPlayer(Player):
             return self._fallback_decision(battle)
 
     def _make_decision(self, battle: Battle):
-        """執行主要決策邏輯"""
-        # 準備回合歷史容器
+        """Execute main decision logic with detailed recording"""
+        # Prepare turn history container
         if not hasattr(battle, "_turn_logs"):
             battle._turn_logs = []
+        
+        # Start detailed recording if not already started
+        if not detailed_recorder.is_recording():
+            detailed_recorder.start_battle_recording(battle)
+        
+        # Record turn start
+        turn_number = getattr(battle, 'turn', len(battle._turn_logs) + 1)
+        turn_start_time = time.time()
+        detailed_recorder.record_turn_start(battle, turn_number)
+        current_turn_index = detailed_recorder.get_current_turn_index()
         # 1) 構建結構化提示
         history_tokens = max(0, min(8, len(getattr(battle, "_turn_logs", []))))
         llm_request = self._prompt_builder.build_battle_prompt(battle, history_tokens)
@@ -85,40 +98,107 @@ class PokeChampLLMMinimaxPlayer(Player):
         console_manager.print_info(f"System: {llm_request.system_prompt}")
         console_manager.print_info(f"User: {llm_request.user_prompt}")
         
-        # 2) 獲取 LLM 回應 (加入錯誤處理)
+        # 2) Get LLM response with detailed recording
+        llm_start_time = time.time()
         try:
             llm_output = self._llm.generate(llm_request).lower()
             console_manager.print_llm_response(llm_output)
+            llm_generation_time = time.time() - llm_start_time
+            
+            # 3) Parse LLM preferences
+            llm_pref_ids, llm_switch_prefs, prefers_strongest = self._prompt_builder.parse_llm_response(llm_output)
+            
+            # Record LLM interaction
+            detailed_recorder.record_llm_interaction(
+                turn_index=current_turn_index,
+                system_prompt=llm_request.system_prompt,
+                user_prompt=llm_request.user_prompt,
+                response=llm_output,
+                parsed_preferences={
+                    "preferred_moves": list(llm_pref_ids),
+                    "preferred_switches": list(llm_switch_prefs),
+                    "prefers_strongest": prefers_strongest
+                },
+                generation_time=llm_generation_time
+            )
+            
         except Exception as e:
             console_manager.print_error(f"LLM error: {e}, using fallback strategy")
             return self._fallback_decision(battle)
-        
-        # 3) 解析 LLM 偏好
-        llm_pref_ids, llm_switch_prefs, prefers_strongest = self._prompt_builder.parse_llm_response(llm_output)
 
-        # 4) 候選動作採樣
+        # 4) Candidate action sampling
         consider_tera = bool(getattr(battle, "can_tera", False))
         action_candidates = self._move_analyzer.analyze_moves(
             battle, llm_pref_ids, llm_switch_prefs, prefers_strongest, consider_tera
         )
 
-        # 如果沒有攻擊招式，使用後備策略
+        # If no attack moves, use fallback strategy
         if not action_candidates:
             console_manager.print_info("No action candidates found, using fallback")
             return self._fallback_decision(battle)
 
-        # 5) 使用 minimax 選擇最佳動作
+        # 5) Use minimax to select best action with detailed recording
+        minimax_start_time = time.time()
+        
+        # Prepare candidates for recording
+        candidates_for_recording = []
+        for score, action, opts in action_candidates:
+            candidate_data = {
+                "score": score,
+                "action_type": "move" if not opts.get("is_switch", False) else "switch",
+                "action_id": getattr(action, 'id', getattr(action, 'species', str(action))),
+                "options": opts
+            }
+            candidates_for_recording.append(candidate_data)
+        
         best_action = self._minimax_engine.select_best_action(action_candidates, battle)
+        minimax_time = time.time() - minimax_start_time
+        
+        # Record minimax analysis
+        if best_action:
+            action, opts = best_action
+            best_action_data = {
+                "action_type": "move" if not opts.get("is_switch", False) else "switch",
+                "action_id": getattr(action, 'id', getattr(action, 'species', str(action))),
+                "options": opts
+            }
+        else:
+            best_action_data = {"error": "no_best_action_found"}
+        
+        detailed_recorder.record_minimax_analysis(
+            turn_index=current_turn_index,
+            search_depth=getattr(self._minimax_engine, '_max_depth', 3),
+            nodes_evaluated=getattr(self._minimax_engine, '_node_counter', 0),
+            candidates=candidates_for_recording,
+            best_action=best_action_data,
+            search_time=minimax_time
+        )
 
-        # 6) 構建指令
+        # 6) Build and record final decision
+        total_decision_time = time.time() - turn_start_time
+        
         if best_action is not None:
             action, opts = best_action
             
-            # 檢查是否為切換動作
+            # Record selected action
+            selected_action_data = {
+                "action_type": "move" if not opts.get("is_switch", False) else "switch",
+                "action_id": getattr(action, 'id', getattr(action, 'species', str(action))),
+                "options": opts,
+                "execution_time": datetime.now().isoformat()
+            }
+            
+            detailed_recorder.record_selected_action(
+                turn_index=current_turn_index,
+                action=selected_action_data,
+                decision_time=total_decision_time
+            )
+            
+            # Check if it's a switch action
             if opts.get("is_switch", False):
-                # 切換寶可夢
+                # Switch Pokemon
                 console_manager.print_info(f"Switching to: {getattr(action, 'species', 'unknown')}")
-                # 記錄回合歷史
+                # Record turn history
                 self._log_turn(
                     battle,
                     our_action=f"switch:{getattr(action, 'species', 'unknown')}",
@@ -127,12 +207,12 @@ class PokeChampLLMMinimaxPlayer(Player):
                 )
                 return self.create_order(action)
             else:
-                # 使用招式
+                # Use move
                 console_manager.print_info(f"Selected move: {getattr(action, 'id', 'unknown')}")
                 if opts.get("terastallize", False):
                     console_manager.print_info("Using Terastallization")
                 
-                # 記錄回合歷史
+                # Record turn history
                 self._log_turn(
                     battle,
                     our_action=f"move:{getattr(action, 'id', 'unknown')}",
@@ -213,26 +293,31 @@ class PokeChampLLMMinimaxPlayer(Player):
             pass
 
     def _battle_finished_callback(self, battle: Battle) -> None:
-        """戰鬥結束時的回調函數"""
+        """Battle finished callback with detailed recording"""
         try:
-            # 確定戰鬥結果
+            # Determine battle result
             result = "win" if battle.won else "loss"
             
-            # 收集戰鬥資訊
+            # Collect battle information
             battle_tag = getattr(battle, 'battle_tag', f"battle_{battle.turn}")
             opponent = getattr(battle, 'opponent_username', 'unknown')
             duration_turns = getattr(battle, 'turn', 0)
             battle_format = getattr(battle, 'format', 'unknown')
             
-            # 計算最終比分 (存活的寶可夢數量)
+            # Calculate final score (surviving Pokemon count)
             our_alive = len([p for p in battle.team.values() if not p.fainted])
             opp_alive = len([p for p in battle.opponent_team.values() if not p.fainted])
             final_score = f"{our_alive}-{opp_alive}"
             
-            # 收集隊伍資訊
+            # Collect team information
             our_team = ", ".join([p.species for p in battle.team.values()])
             
-            # 記錄戰鬥結果
+            # Finish detailed recording and save complete battle record
+            if detailed_recorder.is_recording():
+                detailed_file_path = detailed_recorder.finish_battle_recording(battle, result, final_score)
+                console_manager.print_info(f"Detailed battle record saved: {detailed_file_path}")
+            
+            # Record battle result in summary log
             battle_logger.log_battle_result(
                 battle_tag=battle_tag,
                 result=result,
@@ -243,8 +328,8 @@ class PokeChampLLMMinimaxPlayer(Player):
                 battle_format=battle_format
             )
             
-            # 在控制台顯示簡潔的戰鬥結果
-            console_manager.print_success(f"戰鬥結束: {result.upper()} vs {opponent} ({final_score})")
+            # Display concise battle result in console
+            console_manager.print_success(f"Battle finished: {result.upper()} vs {opponent} ({final_score})")
             
         except Exception as e:
-            console_manager.print_error(f"記錄戰鬥結果時發生錯誤: {e}")
+            console_manager.print_error(f"Error recording battle result: {e}")

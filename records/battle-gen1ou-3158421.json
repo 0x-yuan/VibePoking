@@ -1,0 +1,4201 @@
+{
+  "metadata": {
+    "battle_id": "battle-gen1ou-3158421",
+    "start_timestamp": "2025-09-04T15:35:13.161406",
+    "end_timestamp": "2025-09-04T15:36:02.491995",
+    "result": "win",
+    "opponent": "PAC-BH-SmogSwitch",
+    "battle_format": "gen1ou",
+    "duration_turns": 24,
+    "final_score": "1-0"
+  },
+  "team_configuration": {
+    "our_team": [
+      {
+        "species": "starmie",
+        "level": 100,
+        "types": [
+          "WATER (pokemon type) object",
+          "PSYCHIC (pokemon type) object"
+        ],
+        "stats": {
+          "hp": 323,
+          "atk": 248,
+          "def": 268,
+          "spa": 298,
+          "spd": 298,
+          "spe": 328
+        },
+        "moves": [
+          "blizzard",
+          "psychic",
+          "thunderwave",
+          "recover"
+        ],
+        "ability": "noability",
+        "item": "none"
+      },
+      {
+        "species": "exeggutor",
+        "level": 100,
+        "types": [
+          "GRASS (pokemon type) object",
+          "PSYCHIC (pokemon type) object"
+        ],
+        "stats": {
+          "hp": 393,
+          "atk": 288,
+          "def": 268,
+          "spa": 348,
+          "spd": 348,
+          "spe": 208
+        },
+        "moves": [
+          "sleeppowder",
+          "psychic",
+          "doubleedge",
+          "explosion"
+        ],
+        "ability": "chlorophyll",
+        "item": "none"
+      },
+      {
+        "species": "alakazam",
+        "level": 100,
+        "types": [
+          "PSYCHIC (pokemon type) object"
+        ],
+        "stats": {
+          "hp": 313,
+          "atk": 198,
+          "def": 188,
+          "spa": 368,
+          "spd": 368,
+          "spe": 338
+        },
+        "moves": [
+          "psychic",
+          "seismictoss",
+          "thunderwave",
+          "recover"
+        ],
+        "ability": "noability",
+        "item": "none"
+      },
+      {
+        "species": "chansey",
+        "level": 100,
+        "types": [
+          "NORMAL (pokemon type) object"
+        ],
+        "stats": {
+          "hp": 703,
+          "atk": 108,
+          "def": 108,
+          "spa": 308,
+          "spd": 308,
+          "spe": 198
+        },
+        "moves": [
+          "icebeam",
+          "thunderbolt",
+          "thunderwave",
+          "softboiled"
+        ],
+        "ability": "noability",
+        "item": "none"
+      },
+      {
+        "species": "snorlax",
+        "level": 100,
+        "types": [
+          "NORMAL (pokemon type) object"
+        ],
+        "stats": {
+          "hp": 523,
+          "atk": 318,
+          "def": 228,
+          "spa": 228,
+          "spd": 228,
+          "spe": 158
+        },
+        "moves": [
+          "bodyslam",
+          "reflect",
+          "hyperbeam",
+          "rest"
+        ],
+        "ability": "noability",
+        "item": "none"
+      },
+      {
+        "species": "tauros",
+        "level": 100,
+        "types": [
+          "NORMAL (pokemon type) object"
+        ],
+        "stats": {
+          "hp": 353,
+          "atk": 298,
+          "def": 288,
+          "spa": 238,
+          "spd": 238,
+          "spe": 318
+        },
+        "moves": [
+          "bodyslam",
+          "hyperbeam",
+          "blizzard",
+          "earthquake"
+        ],
+        "ability": "noability",
+        "item": "none"
+      }
+    ],
+    "opponent_team": [
+      {
+        "species": "starmie",
+        "level": 100,
+        "types": [
+          "WATER (pokemon type) object",
+          "PSYCHIC (pokemon type) object"
+        ],
+        "stats": {
+          "hp": null,
+          "atk": null,
+          "def": null,
+          "spa": null,
+          "spd": null,
+          "spe": null
+        },
+        "moves": [],
+        "ability": "None",
+        "item": "unknown_item"
+      }
+    ]
+  },
+  "turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2025-09-04T15:35:13.161681",
+      "battle_state": {
+        "turn": 1,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "blizzard",
+            "psychic",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "exeggutor",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)\nOpponent Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)\nCan Terastallize: False\nAvailable Moves: ['blizzard', 'psychic', 'thunderwave', 'recover']\nMove Details:\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- blizzard: act first; our HP ~80%, opp HP ~79%\n- psychic: act first; our HP ~80%, opp HP ~76%\n- thunderwave: act first; our HP ~80%, opp HP ~100%\n- recover: act first; our HP ~80%, opp HP ~100%\nRecent History (last 0 turns):\n(no recent history)\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0006008148193359375
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 39,
+        "candidates": [
+          {
+            "score": 70.875,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 70.0,
+            "action_type": "switch",
+            "action_id": "exeggutor",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 66.15,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "psychic",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0015997886657714844,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 2,
+      "timestamp": "2025-09-04T15:35:15.729998",
+      "battle_state": {
+        "turn": 2,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.5356037151702786,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "blizzard",
+            "psychic",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "exeggutor",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.87,
+          "status": "FRZ (status) object",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 53.6%)\nOpponent Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 87.0%, Status: FRZ (status) object)\nCan Terastallize: False\nAvailable Moves: ['blizzard', 'psychic', 'thunderwave', 'recover']\nMove Details:\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- blizzard: act first; our HP ~0%, opp HP ~66%\n- psychic: act first; our HP ~0%, opp HP ~63%\n- thunderwave: act first; our HP ~0%, opp HP ~87%\n- recover: act first; our HP ~0%, opp HP ~87%\nRecent History (last 1 turns):\nTurn 1: our=move:blizzard opp=starmie\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0006861686706542969
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 33,
+        "candidates": [
+          {
+            "score": 84.0,
+            "action_type": "switch",
+            "action_id": "exeggutor",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 70.875,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 66.15,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "switch",
+          "action_id": "exeggutor",
+          "options": {
+            "terastallize": false,
+            "is_switch": true
+          }
+        },
+        "search_time": 0.0020148754119873047,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 3,
+      "timestamp": "2025-09-04T15:35:17.697307",
+      "battle_state": {
+        "turn": 3,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.5356037151702786,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "blizzard",
+            "psychic",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "exeggutor",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.87,
+          "status": "FRZ (status) object",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 53.6%)\nOpponent Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 87.0%, Status: FRZ (status) object)\nCan Terastallize: False\nAvailable Moves: ['blizzard', 'psychic', 'thunderwave', 'recover']\nMove Details:\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- blizzard: act first; our HP ~0%, opp HP ~66%\n- psychic: act first; our HP ~0%, opp HP ~63%\n- thunderwave: act first; our HP ~0%, opp HP ~87%\n- recover: act first; our HP ~0%, opp HP ~87%\nRecent History (last 2 turns):\nTurn 1: our=move:blizzard opp=starmie\nTurn 2: our=move:blizzard opp=starmie\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0012621879577636719
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 33,
+        "candidates": [
+          {
+            "score": 84.0,
+            "action_type": "switch",
+            "action_id": "exeggutor",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 70.875,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 66.15,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "switch",
+          "action_id": "exeggutor",
+          "options": {
+            "terastallize": false,
+            "is_switch": true
+          }
+        },
+        "search_time": 0.0015900135040283203,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 4,
+      "timestamp": "2025-09-04T15:35:19.596191",
+      "battle_state": {
+        "turn": 4,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.5356037151702786,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "blizzard",
+            "psychic",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "exeggutor",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.72,
+          "status": "FRZ (status) object",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 53.6%)\nOpponent Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 72.0%, Status: FRZ (status) object)\nCan Terastallize: False\nAvailable Moves: ['blizzard', 'psychic', 'thunderwave', 'recover']\nMove Details:\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- blizzard: act first; our HP ~0%, opp HP ~51%\n- psychic: act first; our HP ~0%, opp HP ~48%\n- thunderwave: act first; our HP ~0%, opp HP ~72%\n- recover: act first; our HP ~0%, opp HP ~72%\nRecent History (last 3 turns):\nTurn 1: our=move:blizzard opp=starmie\nTurn 2: our=move:blizzard opp=starmie\nTurn 3: our=move:blizzard opp=starmie\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0003352165222167969
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 33,
+        "candidates": [
+          {
+            "score": 84.0,
+            "action_type": "switch",
+            "action_id": "exeggutor",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 70.875,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 66.15,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "switch",
+          "action_id": "exeggutor",
+          "options": {
+            "terastallize": false,
+            "is_switch": true
+          }
+        },
+        "search_time": 0.0006961822509765625,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 5,
+      "timestamp": "2025-09-04T15:35:21.479873",
+      "battle_state": {
+        "turn": 5,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.5356037151702786,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "blizzard",
+            "psychic",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "exeggutor",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.57,
+          "status": "FRZ (status) object",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 53.6%)\nOpponent Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 57.0%, Status: FRZ (status) object)\nCan Terastallize: False\nAvailable Moves: ['blizzard', 'psychic', 'thunderwave', 'recover']\nMove Details:\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- blizzard: act first; our HP ~0%, opp HP ~36%\n- psychic: act first; our HP ~0%, opp HP ~33%\n- thunderwave: act first; our HP ~0%, opp HP ~57%\n- recover: act first; our HP ~0%, opp HP ~57%\nRecent History (last 4 turns):\nTurn 1: our=move:blizzard opp=starmie\nTurn 2: our=move:blizzard opp=starmie\nTurn 3: our=move:blizzard opp=starmie\nTurn 4: our=move:blizzard opp=starmie\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0003590583801269531
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 33,
+        "candidates": [
+          {
+            "score": 84.0,
+            "action_type": "switch",
+            "action_id": "exeggutor",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 70.875,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 66.15,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "switch",
+          "action_id": "exeggutor",
+          "options": {
+            "terastallize": false,
+            "is_switch": true
+          }
+        },
+        "search_time": 0.0007171630859375,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 6,
+      "timestamp": "2025-09-04T15:35:23.464546",
+      "battle_state": {
+        "turn": 6,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.5356037151702786,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "blizzard",
+            "psychic",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "exeggutor",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.42,
+          "status": "FRZ (status) object",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 53.6%)\nOpponent Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 42.0%, Status: FRZ (status) object)\nCan Terastallize: False\nAvailable Moves: ['blizzard', 'psychic', 'thunderwave', 'recover']\nMove Details:\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- blizzard: act first; our HP ~0%, opp HP ~21%\n- psychic: act first; our HP ~0%, opp HP ~18%\n- thunderwave: act first; our HP ~0%, opp HP ~42%\n- recover: act first; our HP ~0%, opp HP ~42%\nRecent History (last 5 turns):\nTurn 1: our=move:blizzard opp=starmie\nTurn 2: our=move:blizzard opp=starmie\nTurn 3: our=move:blizzard opp=starmie\nTurn 4: our=move:blizzard opp=starmie\nTurn 5: our=move:blizzard opp=starmie\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.00043320655822753906
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 33,
+        "candidates": [
+          {
+            "score": 84.0,
+            "action_type": "switch",
+            "action_id": "exeggutor",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 70.875,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 66.15,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "switch",
+          "action_id": "exeggutor",
+          "options": {
+            "terastallize": false,
+            "is_switch": true
+          }
+        },
+        "search_time": 0.0006589889526367188,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 7,
+      "timestamp": "2025-09-04T15:35:25.458947",
+      "battle_state": {
+        "turn": 7,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.5356037151702786,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "blizzard",
+            "psychic",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "exeggutor",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.14,
+          "status": "FRZ (status) object",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 53.6%)\nOpponent Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 14.0%, Status: FRZ (status) object)\nCan Terastallize: False\nAvailable Moves: ['blizzard', 'psychic', 'thunderwave', 'recover']\nMove Details:\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- blizzard: act first; our HP ~54%, opp HP ~0%\n- psychic: act first; our HP ~54%, opp HP ~0%\n- thunderwave: act first; our HP ~0%, opp HP ~14%\n- recover: act first; our HP ~0%, opp HP ~14%\nRecent History (last 6 turns):\nTurn 1: our=move:blizzard opp=starmie\nTurn 2: our=move:blizzard opp=starmie\nTurn 3: our=move:blizzard opp=starmie\nTurn 4: our=move:blizzard opp=starmie\nTurn 5: our=move:blizzard opp=starmie\nTurn 6: our=move:blizzard opp=starmie\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.00037384033203125
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 33,
+        "candidates": [
+          {
+            "score": 84.0,
+            "action_type": "switch",
+            "action_id": "exeggutor",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 70.875,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 66.15,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "switch",
+          "action_id": "exeggutor",
+          "options": {
+            "terastallize": false,
+            "is_switch": true
+          }
+        },
+        "search_time": 0.0006320476531982422,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 8,
+      "timestamp": "2025-09-04T15:35:27.728061",
+      "battle_state": {
+        "turn": 8,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.5356037151702786,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "blizzard",
+            "psychic",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "exeggutor",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "chansey",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 53.6%)\nOpponent Pokémon: chansey (NORMAL (pokemon type) object, HP: 100.0%)\nCan Terastallize: False\nAvailable Moves: ['blizzard', 'psychic', 'thunderwave', 'recover']\nMove Details:\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- blizzard: act first; our HP ~14%, opp HP ~58%\n- psychic: act first; our HP ~14%, opp HP ~53%\n- thunderwave: act first; our HP ~14%, opp HP ~100%\n- recover: act first; our HP ~14%, opp HP ~100%\nRecent History (last 7 turns):\nTurn 1: our=move:blizzard opp=starmie\nTurn 2: our=move:blizzard opp=starmie\nTurn 3: our=move:blizzard opp=starmie\nTurn 4: our=move:blizzard opp=starmie\nTurn 5: our=move:blizzard opp=starmie\nTurn 6: our=move:blizzard opp=starmie\nTurn 7: our=move:blizzard opp=starmie\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0027000904083251953
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 33,
+        "candidates": [
+          {
+            "score": 141.75,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 132.3,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "exeggutor",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "psychic",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0019414424896240234,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 9,
+      "timestamp": "2025-09-04T15:35:29.930660",
+      "battle_state": {
+        "turn": 9,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.4086687306501548,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "psychic",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "exeggutor",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "chansey",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 40.9%)\nOpponent Pokémon: chansey (NORMAL (pokemon type) object, HP: 100.0%)\nCan Terastallize: False\nAvailable Moves: ['psychic', 'thunderwave', 'recover']\nMove Details:\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- psychic: act first; our HP ~25%, opp HP ~53%\n- thunderwave: act first; our HP ~25%, opp HP ~100%\n- recover: act first; our HP ~25%, opp HP ~100%\nRecent History (last 8 turns):\nTurn 1: our=move:blizzard opp=starmie\nTurn 2: our=move:blizzard opp=starmie\nTurn 3: our=move:blizzard opp=starmie\nTurn 4: our=move:blizzard opp=starmie\nTurn 5: our=move:blizzard opp=starmie\nTurn 6: our=move:blizzard opp=starmie\nTurn 7: our=move:blizzard opp=starmie\nTurn 8: our=move:blizzard opp=chansey\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.000392913818359375
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 30,
+        "candidates": [
+          {
+            "score": 148.8375,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "exeggutor",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "alakazam",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "psychic",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0011789798736572266,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 10,
+      "timestamp": "2025-09-04T15:35:31.494729",
+      "battle_state": {
+        "turn": 10,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.29102167182662536,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "psychic",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "exeggutor",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "chansey",
+          "hp_fraction": 0.87,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 29.1%)\nOpponent Pokémon: chansey (NORMAL (pokemon type) object, HP: 87.0%)\nCan Terastallize: False\nAvailable Moves: ['psychic', 'thunderwave', 'recover']\nMove Details:\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- psychic: act first; our HP ~13%, opp HP ~40%\n- thunderwave: act first; our HP ~13%, opp HP ~87%\n- recover: act first; our HP ~13%, opp HP ~87%\nRecent History (last 8 turns):\nTurn 2: our=move:blizzard opp=starmie\nTurn 3: our=move:blizzard opp=starmie\nTurn 4: our=move:blizzard opp=starmie\nTurn 5: our=move:blizzard opp=starmie\nTurn 6: our=move:blizzard opp=starmie\nTurn 7: our=move:blizzard opp=starmie\nTurn 8: our=move:blizzard opp=chansey\nTurn 9: our=move:psychic opp=chansey\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.00026702880859375
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 30,
+        "candidates": [
+          {
+            "score": 148.8375,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "exeggutor",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "alakazam",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "psychic",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.00046515464782714844,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 11,
+      "timestamp": "2025-09-04T15:35:32.979381",
+      "battle_state": {
+        "turn": 11,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0.16718266253869968,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "psychic",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "exeggutor",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "chansey",
+          "hp_fraction": 0.73,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)\nOpponent Pokémon: chansey (NORMAL (pokemon type) object, HP: 73.0%)\nCan Terastallize: False\nAvailable Moves: ['psychic', 'thunderwave', 'recover']\nMove Details:\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- psychic: act first; our HP ~1%, opp HP ~26%\n- thunderwave: act first; our HP ~1%, opp HP ~73%\n- recover: act first; our HP ~1%, opp HP ~73%\nRecent History (last 8 turns):\nTurn 3: our=move:blizzard opp=starmie\nTurn 4: our=move:blizzard opp=starmie\nTurn 5: our=move:blizzard opp=starmie\nTurn 6: our=move:blizzard opp=starmie\nTurn 7: our=move:blizzard opp=starmie\nTurn 8: our=move:blizzard opp=chansey\nTurn 9: our=move:psychic opp=chansey\nTurn 10: our=move:psychic opp=chansey\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.00034689903259277344
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 30,
+        "candidates": [
+          {
+            "score": 148.8375,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "exeggutor",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "alakazam",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "psychic",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.00057220458984375,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 12,
+      "timestamp": "2025-09-04T15:35:34.422077",
+      "battle_state": {
+        "turn": 12,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "exeggutor",
+          "hp_fraction": 0.6513994910941476,
+          "status": "none",
+          "types": [
+            "GRASS (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 393,
+            "atk": 288,
+            "def": 268,
+            "spa": 348,
+            "spd": 348,
+            "spe": 208
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "sleeppowder",
+            "psychic",
+            "doubleedge",
+            "explosion"
+          ],
+          "available_switches": [
+            "starmie",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "chansey",
+          "hp_fraction": 0.73,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 6,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 65.1%)\nOpponent Pokémon: chansey (NORMAL (pokemon type) object, HP: 73.0%)\nCan Terastallize: False\nAvailable Moves: ['sleeppowder', 'psychic', 'doubleedge', 'explosion']\nMove Details:\n- Sleep Powder: Type: Grass, Power: None, Accuracy: 75%, PP: 15, Effect: Puts the target to sleep.\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Double Edge: Type: Normal, Power: 120, Accuracy: 100%, PP: 15, Effect: User receives 1/3 the damage inflicted in recoil.\n- Explosion: Type: Normal, Power: 250, Accuracy: 100%, PP: 5, Effect: User faints.\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- sleeppowder: act first; our HP ~2%, opp HP ~73%\n- psychic: act first; our HP ~2%, opp HP ~26%\n- doubleedge: act first; our HP ~2%, opp HP ~38%\n- explosion: act first; our HP ~2%, opp HP ~14%\nRecent History (last 8 turns):\nTurn 4: our=move:blizzard opp=starmie\nTurn 5: our=move:blizzard opp=starmie\nTurn 6: our=move:blizzard opp=starmie\nTurn 7: our=move:blizzard opp=starmie\nTurn 8: our=move:blizzard opp=chansey\nTurn 9: our=move:psychic opp=chansey\nTurn 10: our=move:psychic opp=chansey\nTurn 11: our=switch:exeggutor opp=chansey\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0003120899200439453
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 33,
+        "candidates": [
+          {
+            "score": 187.425,
+            "action_type": "move",
+            "action_id": "explosion",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 141.75,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 105.0,
+            "action_type": "move",
+            "action_id": "doubleedge",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "explosion",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0006122589111328125,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 12,
+      "timestamp": "2025-09-04T15:35:36.409129",
+      "battle_state": {
+        "turn": 12,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "exeggutor",
+          "hp_fraction": 0,
+          "status": "FNT (status) object",
+          "types": [
+            "GRASS (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 393,
+            "atk": 288,
+            "def": 268,
+            "spa": 348,
+            "spd": 348,
+            "spe": 208
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [],
+          "available_switches": [
+            "starmie",
+            "alakazam",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "chansey",
+          "hp_fraction": 0,
+          "status": "FNT (status) object",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 5,
+          "opp_alive": 0
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 0.0%, Status: FNT (status) object)\nOpponent Pokémon: chansey (NORMAL (pokemon type) object, HP: 0.0%, Status: FNT (status) object)\nCan Terastallize: False\nAvailable Moves: []\nMove Details:\nNo detailed move information available\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n(no moves to simulate)\nRecent History (last 8 turns):\nTurn 5: our=move:blizzard opp=starmie\nTurn 6: our=move:blizzard opp=starmie\nTurn 7: our=move:blizzard opp=starmie\nTurn 8: our=move:blizzard opp=chansey\nTurn 9: our=move:psychic opp=chansey\nTurn 10: our=move:psychic opp=chansey\nTurn 11: our=switch:exeggutor opp=chansey\nTurn 12: our=move:explosion opp=chansey\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0002892017364501953
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 21,
+        "candidates": [
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "alakazam",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "chansey",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "snorlax",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "switch",
+          "action_id": "alakazam",
+          "options": {
+            "terastallize": false,
+            "is_switch": true
+          }
+        },
+        "search_time": 0.0003688335418701172,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 13,
+      "timestamp": "2025-09-04T15:35:37.013356",
+      "battle_state": {
+        "turn": 13,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "alakazam",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 313,
+            "atk": 198,
+            "def": 188,
+            "spa": 368,
+            "spd": 368,
+            "spe": 338
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "psychic",
+            "seismictoss",
+            "thunderwave",
+            "recover"
+          ],
+          "available_switches": [
+            "starmie",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "cloyster",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "WATER (pokemon type) object",
+            "ICE (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 5,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: alakazam (PSYCHIC (pokemon type) object, HP: 100.0%)\nOpponent Pokémon: cloyster (WATER (pokemon type) object, ICE (pokemon type) object, HP: 100.0%)\nCan Terastallize: False\nAvailable Moves: ['psychic', 'seismictoss', 'thunderwave', 'recover']\nMove Details:\n- Psychic: Type: Psychic, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to lower the target’s Special Defense by one stage.\n- Seismic Toss: Type: Fighting, Power: None, Accuracy: 100%, PP: 20, Effect: Inflicts damage equal to the user’s level.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Recover: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- psychic: act first; our HP ~60%, opp HP ~53%\n- seismictoss: act first; our HP ~60%, opp HP ~99%\n- thunderwave: act first; our HP ~60%, opp HP ~100%\n- recover: act first; our HP ~60%, opp HP ~100%\nRecent History (last 8 turns):\nTurn 6: our=move:blizzard opp=starmie\nTurn 7: our=move:blizzard opp=starmie\nTurn 8: our=move:blizzard opp=chansey\nTurn 9: our=move:psychic opp=chansey\nTurn 10: our=move:psychic opp=chansey\nTurn 11: our=switch:exeggutor opp=chansey\nTurn 12: our=move:explosion opp=chansey\nTurn 12: our=switch:alakazam opp=chansey\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.00045800209045410156
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 36,
+        "candidates": [
+          {
+            "score": 148.8375,
+            "action_type": "move",
+            "action_id": "psychic",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 50.0,
+            "action_type": "switch",
+            "action_id": "chansey",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 50.0,
+            "action_type": "switch",
+            "action_id": "snorlax",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "psychic",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0010161399841308594,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 13,
+      "timestamp": "2025-09-04T15:35:39.319434",
+      "battle_state": {
+        "turn": 13,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "alakazam",
+          "hp_fraction": 0,
+          "status": "FNT (status) object",
+          "types": [
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 313,
+            "atk": 198,
+            "def": 188,
+            "spa": 368,
+            "spd": 368,
+            "spe": 338
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [],
+          "available_switches": [
+            "starmie",
+            "chansey",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "cloyster",
+          "hp_fraction": 0,
+          "status": "FNT (status) object",
+          "types": [
+            "WATER (pokemon type) object",
+            "ICE (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 4,
+          "opp_alive": 0
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: alakazam (PSYCHIC (pokemon type) object, HP: 0.0%, Status: FNT (status) object)\nOpponent Pokémon: cloyster (WATER (pokemon type) object, ICE (pokemon type) object, HP: 0.0%, Status: FNT (status) object)\nCan Terastallize: False\nAvailable Moves: []\nMove Details:\nNo detailed move information available\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'chansey (NORMAL (pokemon type) object, HP: 100.0%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n(no moves to simulate)\nRecent History (last 8 turns):\nTurn 7: our=move:blizzard opp=starmie\nTurn 8: our=move:blizzard opp=chansey\nTurn 9: our=move:psychic opp=chansey\nTurn 10: our=move:psychic opp=chansey\nTurn 11: our=switch:exeggutor opp=chansey\nTurn 12: our=move:explosion opp=chansey\nTurn 12: our=switch:alakazam opp=chansey\nTurn 13: our=move:psychic opp=cloyster\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0002732276916503906
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 18,
+        "candidates": [
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "chansey",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "snorlax",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "tauros",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "switch",
+          "action_id": "chansey",
+          "options": {
+            "terastallize": false,
+            "is_switch": true
+          }
+        },
+        "search_time": 0.0002472400665283203,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 14,
+      "timestamp": "2025-09-04T15:35:39.938577",
+      "battle_state": {
+        "turn": 14,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "chansey",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 703,
+            "atk": 108,
+            "def": 108,
+            "spa": 308,
+            "spd": 308,
+            "spe": 198
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "icebeam",
+            "thunderbolt",
+            "thunderwave",
+            "softboiled"
+          ],
+          "available_switches": [
+            "starmie",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "jolteon",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "ELECTRIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 4,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: chansey (NORMAL (pokemon type) object, HP: 100.0%)\nOpponent Pokémon: jolteon (ELECTRIC (pokemon type) object, HP: 100.0%)\nCan Terastallize: False\nAvailable Moves: ['icebeam', 'thunderbolt', 'thunderwave', 'softboiled']\nMove Details:\n- Ice Beam: Type: Ice, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to freeze the target.\n- Thunderbolt: Type: Electric, Power: 90, Accuracy: 100%, PP: 15, Effect: Has a 10% chance to paralyze the target.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Soft Boiled: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- icebeam: act first; our HP ~60%, opp HP ~67%\n- thunderbolt: act first; our HP ~60%, opp HP ~83%\n- thunderwave: act first; our HP ~60%, opp HP ~100%\n- softboiled: act first; our HP ~60%, opp HP ~100%\nRecent History (last 8 turns):\nTurn 8: our=move:blizzard opp=chansey\nTurn 9: our=move:psychic opp=chansey\nTurn 10: our=move:psychic opp=chansey\nTurn 11: our=switch:exeggutor opp=chansey\nTurn 12: our=move:explosion opp=chansey\nTurn 12: our=switch:alakazam opp=chansey\nTurn 13: our=move:psychic opp=cloyster\nTurn 13: our=switch:chansey opp=cloyster\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0002880096435546875
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 27,
+        "candidates": [
+          {
+            "score": 104.73750000000001,
+            "action_type": "move",
+            "action_id": "icebeam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 52.368750000000006,
+            "action_type": "move",
+            "action_id": "thunderbolt",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 50.0,
+            "action_type": "switch",
+            "action_id": "snorlax",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "icebeam",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0005550384521484375,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 15,
+      "timestamp": "2025-09-04T15:35:41.745841",
+      "battle_state": {
+        "turn": 15,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "chansey",
+          "hp_fraction": 0.6870554765291608,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 703,
+            "atk": 108,
+            "def": 108,
+            "spa": 308,
+            "spd": 308,
+            "spe": 198
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "icebeam",
+            "thunderbolt",
+            "thunderwave",
+            "softboiled"
+          ],
+          "available_switches": [
+            "starmie",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "jolteon",
+          "hp_fraction": 0.8,
+          "status": "none",
+          "types": [
+            "ELECTRIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 4,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: chansey (NORMAL (pokemon type) object, HP: 68.7%)\nOpponent Pokémon: jolteon (ELECTRIC (pokemon type) object, HP: 80.0%)\nCan Terastallize: False\nAvailable Moves: ['icebeam', 'thunderbolt', 'thunderwave', 'softboiled']\nMove Details:\n- Ice Beam: Type: Ice, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to freeze the target.\n- Thunderbolt: Type: Electric, Power: 90, Accuracy: 100%, PP: 15, Effect: Has a 10% chance to paralyze the target.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Soft Boiled: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- icebeam: act first; our HP ~49%, opp HP ~47%\n- thunderbolt: act first; our HP ~49%, opp HP ~63%\n- thunderwave: act first; our HP ~49%, opp HP ~80%\n- softboiled: act first; our HP ~49%, opp HP ~80%\nRecent History (last 8 turns):\nTurn 9: our=move:psychic opp=chansey\nTurn 10: our=move:psychic opp=chansey\nTurn 11: our=switch:exeggutor opp=chansey\nTurn 12: our=move:explosion opp=chansey\nTurn 12: our=switch:alakazam opp=chansey\nTurn 13: our=move:psychic opp=cloyster\nTurn 13: our=switch:chansey opp=cloyster\nTurn 14: our=move:icebeam opp=jolteon\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0005218982696533203
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 27,
+        "candidates": [
+          {
+            "score": 104.73750000000001,
+            "action_type": "move",
+            "action_id": "icebeam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "snorlax",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "tauros",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "icebeam",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0009968280792236328,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 16,
+      "timestamp": "2025-09-04T15:35:43.677105",
+      "battle_state": {
+        "turn": 16,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "chansey",
+          "hp_fraction": 0.3911806543385491,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 703,
+            "atk": 108,
+            "def": 108,
+            "spa": 308,
+            "spd": 308,
+            "spe": 198
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "icebeam",
+            "thunderbolt",
+            "thunderwave",
+            "softboiled"
+          ],
+          "available_switches": [
+            "starmie",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "jolteon",
+          "hp_fraction": 0.58,
+          "status": "none",
+          "types": [
+            "ELECTRIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 4,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: chansey (NORMAL (pokemon type) object, HP: 39.1%)\nOpponent Pokémon: jolteon (ELECTRIC (pokemon type) object, HP: 58.0%)\nCan Terastallize: False\nAvailable Moves: ['icebeam', 'thunderbolt', 'thunderwave', 'softboiled']\nMove Details:\n- Ice Beam: Type: Ice, Power: 90, Accuracy: 100%, PP: 10, Effect: Has a 10% chance to freeze the target.\n- Thunderbolt: Type: Electric, Power: 90, Accuracy: 100%, PP: 15, Effect: Has a 10% chance to paralyze the target.\n- Thunder Wave: Type: Electric, Power: None, Accuracy: 90%, PP: 20, Effect: Paralyzes the target.\n- Soft Boiled: Type: Normal, Power: None, Accuracy: None%, PP: 5, Effect: Heals the user by half its max HP.\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- icebeam: act first; our HP ~19%, opp HP ~25%\n- thunderbolt: act first; our HP ~19%, opp HP ~41%\n- thunderwave: act first; our HP ~19%, opp HP ~58%\n- softboiled: act first; our HP ~19%, opp HP ~58%\nRecent History (last 8 turns):\nTurn 10: our=move:psychic opp=chansey\nTurn 11: our=switch:exeggutor opp=chansey\nTurn 12: our=move:explosion opp=chansey\nTurn 12: our=switch:alakazam opp=chansey\nTurn 13: our=move:psychic opp=cloyster\nTurn 13: our=switch:chansey opp=cloyster\nTurn 14: our=move:icebeam opp=jolteon\nTurn 15: our=move:icebeam opp=jolteon\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0004429817199707031
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 27,
+        "candidates": [
+          {
+            "score": 104.73750000000001,
+            "action_type": "move",
+            "action_id": "icebeam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "snorlax",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "tauros",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "icebeam",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0005450248718261719,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 16,
+      "timestamp": "2025-09-04T15:35:45.614960",
+      "battle_state": {
+        "turn": 16,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "chansey",
+          "hp_fraction": 0,
+          "status": "FNT (status) object",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 703,
+            "atk": 108,
+            "def": 108,
+            "spa": 308,
+            "spd": 308,
+            "spe": 198
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [],
+          "available_switches": [
+            "starmie",
+            "snorlax",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "jolteon",
+          "hp_fraction": 0.58,
+          "status": "none",
+          "types": [
+            "ELECTRIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 3,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: chansey (NORMAL (pokemon type) object, HP: 0.0%, Status: FNT (status) object)\nOpponent Pokémon: jolteon (ELECTRIC (pokemon type) object, HP: 58.0%)\nCan Terastallize: False\nAvailable Moves: []\nMove Details:\nNo detailed move information available\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'snorlax (NORMAL (pokemon type) object, HP: 100.0%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n(no moves to simulate)\nRecent History (last 8 turns):\nTurn 11: our=switch:exeggutor opp=chansey\nTurn 12: our=move:explosion opp=chansey\nTurn 12: our=switch:alakazam opp=chansey\nTurn 13: our=move:psychic opp=cloyster\nTurn 13: our=switch:chansey opp=cloyster\nTurn 14: our=move:icebeam opp=jolteon\nTurn 15: our=move:icebeam opp=jolteon\nTurn 16: our=move:icebeam opp=jolteon\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.00029015541076660156
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 15,
+        "candidates": [
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "snorlax",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "tauros",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 35.01547987616099,
+            "action_type": "switch",
+            "action_id": "starmie",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "switch",
+          "action_id": "snorlax",
+          "options": {
+            "terastallize": false,
+            "is_switch": true
+          }
+        },
+        "search_time": 0.0002040863037109375,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 17,
+      "timestamp": "2025-09-04T15:35:46.213859",
+      "battle_state": {
+        "turn": 17,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "snorlax",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 523,
+            "atk": 318,
+            "def": 228,
+            "spa": 228,
+            "spd": 228,
+            "spe": 158
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "bodyslam",
+            "reflect",
+            "hyperbeam",
+            "rest"
+          ],
+          "available_switches": [
+            "starmie",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "jolteon",
+          "hp_fraction": 0.58,
+          "status": "none",
+          "types": [
+            "ELECTRIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 3,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: snorlax (NORMAL (pokemon type) object, HP: 100.0%)\nOpponent Pokémon: jolteon (ELECTRIC (pokemon type) object, HP: 58.0%)\nCan Terastallize: False\nAvailable Moves: ['bodyslam', 'reflect', 'hyperbeam', 'rest']\nMove Details:\n- Body Slam: Type: Normal, Power: 85, Accuracy: 100%, PP: 15, Effect: Has a 30% chance to paralyze the target.\n- Reflect: Type: Psychic, Power: None, Accuracy: None%, PP: 20, Effect: Reduces damage from physical attacks by half.\n- Hyper Beam: Type: Normal, Power: 150, Accuracy: 90%, PP: 5, Effect: User foregoes its next turn to recharge.\n- Rest: Type: Psychic, Power: None, Accuracy: None%, PP: 5, Effect: User sleeps for two turns, completely healing itself.\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- bodyslam: act first; our HP ~80%, opp HP ~13%\n- reflect: act first; our HP ~80%, opp HP ~58%\n- hyperbeam: act first; our HP ~100%, opp HP ~0%\n- rest: act first; our HP ~80%, opp HP ~58%\nRecent History (last 8 turns):\nTurn 12: our=move:explosion opp=chansey\nTurn 12: our=switch:alakazam opp=chansey\nTurn 13: our=move:psychic opp=cloyster\nTurn 13: our=switch:chansey opp=cloyster\nTurn 14: our=move:icebeam opp=jolteon\nTurn 15: our=move:icebeam opp=jolteon\nTurn 16: our=move:icebeam opp=jolteon\nTurn 16: our=switch:snorlax opp=jolteon\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.002506256103515625
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 24,
+        "candidates": [
+          {
+            "score": 248.0625,
+            "action_type": "move",
+            "action_id": "hyperbeam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 133.875,
+            "action_type": "move",
+            "action_id": "bodyslam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 50.0,
+            "action_type": "switch",
+            "action_id": "tauros",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "hyperbeam",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0031900405883789062,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 18,
+      "timestamp": "2025-09-04T15:35:48.198166",
+      "battle_state": {
+        "turn": 18,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "snorlax",
+          "hp_fraction": 0.6787762906309751,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 523,
+            "atk": 318,
+            "def": 228,
+            "spa": 228,
+            "spd": 228,
+            "spe": 158
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "bodyslam",
+            "reflect",
+            "hyperbeam",
+            "rest"
+          ],
+          "available_switches": [
+            "starmie",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "jolteon",
+          "hp_fraction": 0.58,
+          "status": "none",
+          "types": [
+            "ELECTRIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 3,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: snorlax (NORMAL (pokemon type) object, HP: 67.9%)\nOpponent Pokémon: jolteon (ELECTRIC (pokemon type) object, HP: 58.0%)\nCan Terastallize: False\nAvailable Moves: ['bodyslam', 'reflect', 'hyperbeam', 'rest']\nMove Details:\n- Body Slam: Type: Normal, Power: 85, Accuracy: 100%, PP: 15, Effect: Has a 30% chance to paralyze the target.\n- Reflect: Type: Psychic, Power: None, Accuracy: None%, PP: 20, Effect: Reduces damage from physical attacks by half.\n- Hyper Beam: Type: Normal, Power: 150, Accuracy: 90%, PP: 5, Effect: User foregoes its next turn to recharge.\n- Rest: Type: Psychic, Power: None, Accuracy: None%, PP: 5, Effect: User sleeps for two turns, completely healing itself.\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- bodyslam: act first; our HP ~20%, opp HP ~13%\n- reflect: act first; our HP ~20%, opp HP ~58%\n- hyperbeam: act first; our HP ~68%, opp HP ~0%\n- rest: act first; our HP ~20%, opp HP ~58%\nRecent History (last 8 turns):\nTurn 12: our=switch:alakazam opp=chansey\nTurn 13: our=move:psychic opp=cloyster\nTurn 13: our=switch:chansey opp=cloyster\nTurn 14: our=move:icebeam opp=jolteon\nTurn 15: our=move:icebeam opp=jolteon\nTurn 16: our=move:icebeam opp=jolteon\nTurn 16: our=switch:snorlax opp=jolteon\nTurn 17: our=move:hyperbeam opp=jolteon\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0003237724304199219
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 30,
+        "candidates": [
+          {
+            "score": 248.0625,
+            "action_type": "move",
+            "action_id": "hyperbeam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 133.875,
+            "action_type": "move",
+            "action_id": "bodyslam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "tauros",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "hyperbeam",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0007228851318359375,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 19,
+      "timestamp": "2025-09-04T15:35:50.409639",
+      "battle_state": {
+        "turn": 19,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "snorlax",
+          "hp_fraction": 0.3575525812619503,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 523,
+            "atk": 318,
+            "def": 228,
+            "spa": 228,
+            "spd": 228,
+            "spe": 158
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "bodyslam",
+            "reflect",
+            "hyperbeam",
+            "rest"
+          ],
+          "available_switches": [
+            "starmie",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "exeggutor",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "GRASS (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 3,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: snorlax (NORMAL (pokemon type) object, HP: 35.8%)\nOpponent Pokémon: exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 100.0%)\nCan Terastallize: False\nAvailable Moves: ['bodyslam', 'reflect', 'hyperbeam', 'rest']\nMove Details:\n- Body Slam: Type: Normal, Power: 85, Accuracy: 100%, PP: 15, Effect: Has a 30% chance to paralyze the target.\n- Reflect: Type: Psychic, Power: None, Accuracy: None%, PP: 20, Effect: Reduces damage from physical attacks by half.\n- Hyper Beam: Type: Normal, Power: 150, Accuracy: 90%, PP: 5, Effect: User foregoes its next turn to recharge.\n- Rest: Type: Psychic, Power: None, Accuracy: None%, PP: 5, Effect: User sleeps for two turns, completely healing itself.\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n- bodyslam: act first; our HP ~0%, opp HP ~55%\n- reflect: act first; our HP ~0%, opp HP ~100%\n- hyperbeam: act first; our HP ~0%, opp HP ~21%\n- rest: act first; our HP ~0%, opp HP ~100%\nRecent History (last 8 turns):\nTurn 13: our=move:psychic opp=cloyster\nTurn 13: our=switch:chansey opp=cloyster\nTurn 14: our=move:icebeam opp=jolteon\nTurn 15: our=move:icebeam opp=jolteon\nTurn 16: our=move:icebeam opp=jolteon\nTurn 16: our=switch:snorlax opp=jolteon\nTurn 17: our=move:hyperbeam opp=jolteon\nTurn 18: our=move:hyperbeam opp=jolteon\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.001991748809814453
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 30,
+        "candidates": [
+          {
+            "score": 248.0625,
+            "action_type": "move",
+            "action_id": "hyperbeam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 133.875,
+            "action_type": "move",
+            "action_id": "bodyslam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "tauros",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "hyperbeam",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0018329620361328125,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 19,
+      "timestamp": "2025-09-04T15:35:52.399403",
+      "battle_state": {
+        "turn": 19,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "snorlax",
+          "hp_fraction": 0,
+          "status": "FNT (status) object",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 523,
+            "atk": 318,
+            "def": 228,
+            "spa": 228,
+            "spd": 228,
+            "spe": 158
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [],
+          "available_switches": [
+            "starmie",
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "exeggutor",
+          "hp_fraction": 0,
+          "status": "FNT (status) object",
+          "types": [
+            "GRASS (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 2,
+          "opp_alive": 0
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: snorlax (NORMAL (pokemon type) object, HP: 0.0%, Status: FNT (status) object)\nOpponent Pokémon: exeggutor (GRASS (pokemon type) object, PSYCHIC (pokemon type) object, HP: 0.0%, Status: FNT (status) object)\nCan Terastallize: False\nAvailable Moves: []\nMove Details:\nNo detailed move information available\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)', 'tauros (NORMAL (pokemon type) object, HP: 100.0%)']\nOne-step Lookahead (our action -> approx HPs):\n(no moves to simulate)\nRecent History (last 8 turns):\nTurn 13: our=switch:chansey opp=cloyster\nTurn 14: our=move:icebeam opp=jolteon\nTurn 15: our=move:icebeam opp=jolteon\nTurn 16: our=move:icebeam opp=jolteon\nTurn 16: our=switch:snorlax opp=jolteon\nTurn 17: our=move:hyperbeam opp=jolteon\nTurn 18: our=move:hyperbeam opp=jolteon\nTurn 19: our=move:hyperbeam opp=exeggutor\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.000392913818359375
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 8,
+        "candidates": [
+          {
+            "score": 60.0,
+            "action_type": "switch",
+            "action_id": "tauros",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          },
+          {
+            "score": 35.01547987616099,
+            "action_type": "switch",
+            "action_id": "starmie",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "switch",
+          "action_id": "tauros",
+          "options": {
+            "terastallize": false,
+            "is_switch": true
+          }
+        },
+        "search_time": 0.0001590251922607422,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 20,
+      "timestamp": "2025-09-04T15:35:53.005522",
+      "battle_state": {
+        "turn": 20,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "tauros",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 353,
+            "atk": 298,
+            "def": 288,
+            "spa": 238,
+            "spd": 238,
+            "spe": 318
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "bodyslam",
+            "hyperbeam",
+            "blizzard",
+            "earthquake"
+          ],
+          "available_switches": [
+            "starmie"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "tauros",
+          "hp_fraction": 1.0,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 2,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: tauros (NORMAL (pokemon type) object, HP: 100.0%)\nOpponent Pokémon: tauros (NORMAL (pokemon type) object, HP: 100.0%)\nCan Terastallize: False\nAvailable Moves: ['bodyslam', 'hyperbeam', 'blizzard', 'earthquake']\nMove Details:\n- Body Slam: Type: Normal, Power: 85, Accuracy: 100%, PP: 15, Effect: Has a 30% chance to paralyze the target.\n- Hyper Beam: Type: Normal, Power: 150, Accuracy: 90%, PP: 5, Effect: User foregoes its next turn to recharge.\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Earthquake: Type: Ground, Power: 100, Accuracy: 100%, PP: 10, Effect: Inflicts regular damage and can hit Dig users.\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)']\nOne-step Lookahead (our action -> approx HPs):\n- bodyslam: act first; our HP ~60%, opp HP ~55%\n- hyperbeam: act first; our HP ~60%, opp HP ~21%\n- blizzard: act first; our HP ~60%, opp HP ~58%\n- earthquake: act first; our HP ~60%, opp HP ~65%\nRecent History (last 8 turns):\nTurn 14: our=move:icebeam opp=jolteon\nTurn 15: our=move:icebeam opp=jolteon\nTurn 16: our=move:icebeam opp=jolteon\nTurn 16: our=switch:snorlax opp=jolteon\nTurn 17: our=move:hyperbeam opp=jolteon\nTurn 18: our=move:hyperbeam opp=jolteon\nTurn 19: our=move:hyperbeam opp=exeggutor\nTurn 19: our=switch:tauros opp=exeggutor\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0004918575286865234
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 21,
+        "candidates": [
+          {
+            "score": 248.0625,
+            "action_type": "move",
+            "action_id": "hyperbeam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 133.875,
+            "action_type": "move",
+            "action_id": "bodyslam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 126.0,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "hyperbeam",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.017894983291625977,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 21,
+      "timestamp": "2025-09-04T15:35:55.129103",
+      "battle_state": {
+        "turn": 21,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "tauros",
+          "hp_fraction": 0.019830028328611898,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 353,
+            "atk": 298,
+            "def": 288,
+            "spa": 238,
+            "spd": 238,
+            "spe": 318
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "recharge"
+          ],
+          "available_switches": []
+        },
+        "opponent_pokemon": {
+          "species": "tauros",
+          "hp_fraction": 0.47,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 2,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: tauros (NORMAL (pokemon type) object, HP: 2.0%)\nOpponent Pokémon: tauros (NORMAL (pokemon type) object, HP: 47.0%)\nCan Terastallize: False\nAvailable Moves: ['recharge']\nMove Details:\n- recharge: Details not available\nAvailable Switches: []\nOne-step Lookahead (our action -> approx HPs):\n- recharge: act first; our HP ~0%, opp HP ~47%\nRecent History (last 8 turns):\nTurn 15: our=move:icebeam opp=jolteon\nTurn 16: our=move:icebeam opp=jolteon\nTurn 16: our=switch:snorlax opp=jolteon\nTurn 17: our=move:hyperbeam opp=jolteon\nTurn 18: our=move:hyperbeam opp=jolteon\nTurn 19: our=move:hyperbeam opp=exeggutor\nTurn 19: our=switch:tauros opp=exeggutor\nTurn 20: our=move:hyperbeam opp=tauros\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.000408172607421875
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 3,
+        "candidates": [
+          {
+            "score": 0.0,
+            "action_type": "move",
+            "action_id": "recharge",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "recharge",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 9.584426879882812e-05,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 22,
+      "timestamp": "2025-09-04T15:35:55.846559",
+      "battle_state": {
+        "turn": 22,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "tauros",
+          "hp_fraction": 0.019830028328611898,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 353,
+            "atk": 298,
+            "def": 288,
+            "spa": 238,
+            "spd": 238,
+            "spe": 318
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "bodyslam",
+            "hyperbeam",
+            "blizzard",
+            "earthquake"
+          ],
+          "available_switches": [
+            "starmie"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "tauros",
+          "hp_fraction": 0.47,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 2,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: tauros (NORMAL (pokemon type) object, HP: 2.0%)\nOpponent Pokémon: tauros (NORMAL (pokemon type) object, HP: 47.0%)\nCan Terastallize: False\nAvailable Moves: ['bodyslam', 'hyperbeam', 'blizzard', 'earthquake']\nMove Details:\n- Body Slam: Type: Normal, Power: 85, Accuracy: 100%, PP: 15, Effect: Has a 30% chance to paralyze the target.\n- Hyper Beam: Type: Normal, Power: 150, Accuracy: 90%, PP: 5, Effect: User foregoes its next turn to recharge.\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Earthquake: Type: Ground, Power: 100, Accuracy: 100%, PP: 10, Effect: Inflicts regular damage and can hit Dig users.\nAvailable Switches: ['starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 16.7%)']\nOne-step Lookahead (our action -> approx HPs):\n- bodyslam: act first; our HP ~0%, opp HP ~2%\n- hyperbeam: act first; our HP ~2%, opp HP ~0%\n- blizzard: act first; our HP ~0%, opp HP ~5%\n- earthquake: act first; our HP ~0%, opp HP ~12%\nRecent History (last 8 turns):\nTurn 16: our=move:icebeam opp=jolteon\nTurn 16: our=switch:snorlax opp=jolteon\nTurn 17: our=move:hyperbeam opp=jolteon\nTurn 18: our=move:hyperbeam opp=jolteon\nTurn 19: our=move:hyperbeam opp=exeggutor\nTurn 19: our=switch:tauros opp=exeggutor\nTurn 20: our=move:hyperbeam opp=tauros\nTurn 21: our=move:recharge opp=tauros\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0002620220184326172
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 21,
+        "candidates": [
+          {
+            "score": 248.0625,
+            "action_type": "move",
+            "action_id": "hyperbeam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 133.875,
+            "action_type": "move",
+            "action_id": "bodyslam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 126.0,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "hyperbeam",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0005130767822265625,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 22,
+      "timestamp": "2025-09-04T15:35:57.783063",
+      "battle_state": {
+        "turn": 22,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "starmie",
+          "hp_fraction": 0,
+          "status": "FNT (status) object",
+          "types": [
+            "WATER (pokemon type) object",
+            "PSYCHIC (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 323,
+            "atk": 248,
+            "def": 268,
+            "spa": 298,
+            "spd": 298,
+            "spe": 328
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [],
+          "available_switches": [
+            "tauros"
+          ]
+        },
+        "opponent_pokemon": {
+          "species": "tauros",
+          "hp_fraction": 0.47,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 1,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: starmie (WATER (pokemon type) object, PSYCHIC (pokemon type) object, HP: 0.0%, Status: FNT (status) object)\nOpponent Pokémon: tauros (NORMAL (pokemon type) object, HP: 47.0%)\nCan Terastallize: False\nAvailable Moves: []\nMove Details:\nNo detailed move information available\nAvailable Switches: ['tauros (NORMAL (pokemon type) object, HP: 2.0%)']\nOne-step Lookahead (our action -> approx HPs):\n(no moves to simulate)\nRecent History (last 8 turns):\nTurn 16: our=switch:snorlax opp=jolteon\nTurn 17: our=move:hyperbeam opp=jolteon\nTurn 18: our=move:hyperbeam opp=jolteon\nTurn 19: our=move:hyperbeam opp=exeggutor\nTurn 19: our=switch:tauros opp=exeggutor\nTurn 20: our=move:hyperbeam opp=tauros\nTurn 21: our=move:recharge opp=tauros\nTurn 22: our=switch:starmie opp=tauros\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.000263214111328125
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 5,
+        "candidates": [
+          {
+            "score": 30.594900849858355,
+            "action_type": "switch",
+            "action_id": "tauros",
+            "options": {
+              "terastallize": false,
+              "is_switch": true
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "switch",
+          "action_id": "tauros",
+          "options": {
+            "terastallize": false,
+            "is_switch": true
+          }
+        },
+        "search_time": 0.00012302398681640625,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 23,
+      "timestamp": "2025-09-04T15:35:58.467253",
+      "battle_state": {
+        "turn": 23,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "tauros",
+          "hp_fraction": 0.019830028328611898,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 353,
+            "atk": 298,
+            "def": 288,
+            "spa": 238,
+            "spd": 238,
+            "spe": 318
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "bodyslam",
+            "hyperbeam",
+            "blizzard",
+            "earthquake"
+          ],
+          "available_switches": []
+        },
+        "opponent_pokemon": {
+          "species": "tauros",
+          "hp_fraction": 0.47,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 1,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: tauros (NORMAL (pokemon type) object, HP: 2.0%)\nOpponent Pokémon: tauros (NORMAL (pokemon type) object, HP: 47.0%)\nCan Terastallize: False\nAvailable Moves: ['bodyslam', 'hyperbeam', 'blizzard', 'earthquake']\nMove Details:\n- Body Slam: Type: Normal, Power: 85, Accuracy: 100%, PP: 15, Effect: Has a 30% chance to paralyze the target.\n- Hyper Beam: Type: Normal, Power: 150, Accuracy: 90%, PP: 5, Effect: User foregoes its next turn to recharge.\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Earthquake: Type: Ground, Power: 100, Accuracy: 100%, PP: 10, Effect: Inflicts regular damage and can hit Dig users.\nAvailable Switches: []\nOne-step Lookahead (our action -> approx HPs):\n- bodyslam: act first; our HP ~0%, opp HP ~2%\n- hyperbeam: act first; our HP ~2%, opp HP ~0%\n- blizzard: act first; our HP ~0%, opp HP ~5%\n- earthquake: act first; our HP ~0%, opp HP ~12%\nRecent History (last 8 turns):\nTurn 17: our=move:hyperbeam opp=jolteon\nTurn 18: our=move:hyperbeam opp=jolteon\nTurn 19: our=move:hyperbeam opp=exeggutor\nTurn 19: our=switch:tauros opp=exeggutor\nTurn 20: our=move:hyperbeam opp=tauros\nTurn 21: our=move:recharge opp=tauros\nTurn 22: our=switch:starmie opp=tauros\nTurn 22: our=switch:tauros opp=tauros\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.0003521442413330078
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 24,
+        "candidates": [
+          {
+            "score": 248.0625,
+            "action_type": "move",
+            "action_id": "hyperbeam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 133.875,
+            "action_type": "move",
+            "action_id": "bodyslam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 126.0,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "hyperbeam",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0007998943328857422,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    },
+    {
+      "turn_number": 24,
+      "timestamp": "2025-09-04T15:36:00.476027",
+      "battle_state": {
+        "turn": 24,
+        "can_terastallize": false,
+        "weather": "none",
+        "field_effects": [],
+        "side_conditions": {
+          "our": [],
+          "opponent": []
+        },
+        "our_pokemon": {
+          "species": "tauros",
+          "hp_fraction": 0.019830028328611898,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": 353,
+            "atk": 298,
+            "def": 288,
+            "spa": 238,
+            "spd": 238,
+            "spe": 318
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "moves": [
+            "bodyslam",
+            "hyperbeam",
+            "blizzard",
+            "earthquake"
+          ],
+          "available_switches": []
+        },
+        "opponent_pokemon": {
+          "species": "tauros",
+          "hp_fraction": 0.47,
+          "status": "none",
+          "types": [
+            "NORMAL (pokemon type) object"
+          ],
+          "stats": {
+            "hp": null,
+            "atk": null,
+            "def": null,
+            "spa": null,
+            "spd": null,
+            "spe": null
+          },
+          "boosts": {
+            "accuracy": 0,
+            "atk": 0,
+            "def": 0,
+            "evasion": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          }
+        },
+        "team_status": {
+          "our_alive": 1,
+          "opp_alive": 1
+        }
+      },
+      "llm_interaction": {
+        "system_prompt": "You are an expert competitive Pokémon decision-maker. Analyze the battle situation and respond with a JSON object containing your recommendations. Format: {\"preferred_moves\": [\"move1\", \"move2\"], \"preferred_switches\": [\"pokemon1\"], \"strategy\": \"aggressive|defensive|balanced\", \"use_strongest\": true|false, \"analysis\": \"brief explanation\"}",
+        "user_prompt": "Our Pokémon: tauros (NORMAL (pokemon type) object, HP: 2.0%)\nOpponent Pokémon: tauros (NORMAL (pokemon type) object, HP: 47.0%)\nCan Terastallize: False\nAvailable Moves: ['bodyslam', 'hyperbeam', 'blizzard', 'earthquake']\nMove Details:\n- Body Slam: Type: Normal, Power: 85, Accuracy: 100%, PP: 15, Effect: Has a 30% chance to paralyze the target.\n- Hyper Beam: Type: Normal, Power: 150, Accuracy: 90%, PP: 5, Effect: User foregoes its next turn to recharge.\n- Blizzard: Type: Ice, Power: 110, Accuracy: 70%, PP: 5, Effect: Has a 10% chance to freeze the target.\n- Earthquake: Type: Ground, Power: 100, Accuracy: 100%, PP: 10, Effect: Inflicts regular damage and can hit Dig users.\nAvailable Switches: []\nOne-step Lookahead (our action -> approx HPs):\n- bodyslam: act first; our HP ~0%, opp HP ~2%\n- hyperbeam: act first; our HP ~2%, opp HP ~0%\n- blizzard: act first; our HP ~0%, opp HP ~5%\n- earthquake: act first; our HP ~0%, opp HP ~12%\nRecent History (last 8 turns):\nTurn 18: our=move:hyperbeam opp=jolteon\nTurn 19: our=move:hyperbeam opp=exeggutor\nTurn 19: our=switch:tauros opp=exeggutor\nTurn 20: our=move:hyperbeam opp=tauros\nTurn 21: our=move:recharge opp=tauros\nTurn 22: our=switch:starmie opp=tauros\nTurn 22: our=switch:tauros opp=tauros\nTurn 23: our=move:hyperbeam opp=tauros\n\nConsider type matchups carefully:\n- What types is our current Pokémon weak/resistant to?\n- What types is the opponent weak/resistant to?\n- Should we switch to gain a type advantage?\n- Which moves would be most/least effective based on power, accuracy, and effects?\n- Consider move effects like paralysis, burn, status conditions that could be strategically important.\n",
+        "response": "actions: [terablast, uturn, strongest]\nopponent_moves: [strongest_stab, safer_secondary]",
+        "parsed_preferences": {
+          "preferred_moves": [
+            "uturn",
+            "terablast"
+          ],
+          "preferred_switches": [],
+          "prefers_strongest": true
+        },
+        "generation_time": 0.00033402442932128906
+      },
+      "minimax_analysis": {
+        "search_depth": 3,
+        "nodes_evaluated": 24,
+        "candidates": [
+          {
+            "score": 248.0625,
+            "action_type": "move",
+            "action_id": "hyperbeam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 133.875,
+            "action_type": "move",
+            "action_id": "bodyslam",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          },
+          {
+            "score": 126.0,
+            "action_type": "move",
+            "action_id": "blizzard",
+            "options": {
+              "terastallize": false,
+              "is_switch": false
+            }
+          }
+        ],
+        "best_action": {
+          "action_type": "move",
+          "action_id": "hyperbeam",
+          "options": {
+            "terastallize": false,
+            "is_switch": false
+          }
+        },
+        "search_time": 0.0007770061492919922,
+        "evaluation_details": null
+      },
+      "selected_action": {},
+      "opponent_action": null,
+      "turn_outcome": {},
+      "decision_time": 0.0
+    }
+  ],
+  "performance_metrics": {
+    "total_decision_time": 0.0,
+    "avg_decision_time": 0.0,
+    "llm_calls": 29,
+    "minimax_evaluations": 29,
+    "search_efficiency": 1.0
+  }
+}

@@ -1,1 +1,16 @@
 timestamp,battle_tag,result,opponent,our_team,duration_turns,final_score,battle_format
+2025-09-03 20:22:43,battle-gen1ou-3114092,win,TestRandom_01,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",68,2-0,gen1ou
+2025-09-03 20:26:19,battle-gen1ou-3114322,win,TestRandom_01,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",28,3-0,gen1ou
+2025-09-03 20:59:41,battle-gen1ou-3115721,win,PAC-BH-G1Boss,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",35,2-0,gen1ou
+2025-09-04 13:39:13,battle-gen1ou-3153342,loss,PAC-BH-SmogSwitch,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",13,0-1,gen1ou
+2025-09-04 13:40:55,battle-gen1ou-3153368,loss,PAC-MM-SynRLV0,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",40,0-1,gen1ou
+2025-09-04 13:42:39,battle-gen1ou-3153432,loss,PAC-MM-SynRLV0,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",46,0-1,gen1ou
+2025-09-04 13:44:13,battle-gen1ou-3153515,loss,PAC-MM-SynRLV0,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",39,0-2,gen1ou
+2025-09-04 15:36:02,battle-gen1ou-3158421,win,PAC-BH-SmogSwitch,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",24,1-0,gen1ou
+2025-09-04 15:36:57,battle-gen1ou-3158461,win,PAC-MM-SynRLV0,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",24,3-0,gen1ou
+2025-09-04 15:37:45,battle-gen1ou-3158504,loss,PAC-BH-SmogSwitch,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",22,0-1,gen1ou
+2025-09-04 15:38:25,battle-gen1ou-3158540,loss,PAC-BH-GymLeader,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",18,0-1,gen1ou
+2025-09-04 15:39:33,battle-gen1ou-3158567,loss,PAC-MM-SmallILFA,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",32,0-3,gen1ou
+2025-09-04 15:42:22,battle-gen1ou-3158696,loss,PAC-MM-SmallILFA,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",28,0-3,gen1ou
+2025-09-04 15:43:51,battle-gen1ou-3158739,loss,PAC-MM-BaseRNN,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",38,0-5,gen1ou
+2025-09-04 16:18:44,battle-gen1ou-3160132,loss,PAC-MM-SynRLV0,"starmie, exeggutor, alakazam, chansey, snorlax, tauros",18,0-2,gen1ou
